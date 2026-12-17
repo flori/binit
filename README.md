@@ -227,7 +227,7 @@ Florian Frank <mailto:flori@ping.de>
 
 ## License 📄
 
-Apache License, Version 2.0
+MIT License
 
 See the [LICENSE](./LICENSE) file in the repository for full license
 text.
